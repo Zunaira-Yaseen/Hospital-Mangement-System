@@ -1,0 +1,3 @@
+ctrl+shift+`
+
+npx create-react-app filename

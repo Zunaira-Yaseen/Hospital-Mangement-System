@@ -1,0 +1,109 @@
+
+.top-doctors {
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    max-width: 1200px;
+  }
+  
+  .top-doctors h2 {
+   font-size: 2rem;
+  font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .top-doctors p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+  }
+   span {
+  color: #667eea;
+   text-align: center;
+  
+}
+  
+
+  .doctors-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+
+  .image {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Doctor image */
+  .image img {
+    width: 100%;
+    margin-top: -8px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+  }
+  
+  /* Doctor details */
+  .details {
+    padding: 10px;
+    text-align: left;
+  }
+  
+  .details p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #444;
+  }
+  
+  /* Availability section */
+  .available {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    margin-left: 100px;
+  }
+  
+  .available p:nth-child(2) {
+    font-size: 12px;
+    color: green;
+    font-weight: bold;
+  }
+  
+  /* More button */
+  .top-doctors button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .top-doctors button:hover {
+    background-color: #0056b3;
+  }
+
+  @media (max-width: 480px) {
+    .image{
+         height: 50%;
+    }
+  }

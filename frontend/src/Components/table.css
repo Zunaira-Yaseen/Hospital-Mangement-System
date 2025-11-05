@@ -1,0 +1,82 @@
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+ margin-left: 70px;
+}
+
+thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.Appointment h2{
+     font-size: 2rem;
+  font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+  span {
+  color: #667eea;
+   text-align: center;
+  
+}
+th {
+  padding: 15px 12px;
+  text-align: left;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+  background: #f7fafc;
+  transform: scale(1.0);
+}
+
+td {
+  padding: 12px 10px;
+  color: #2d3748;
+  font-size: 0.9rem;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tbody tr:nth-child(even):hover {
+  background: #edf2f7;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  th, td {
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  th, td {
+    padding: 8px 6px;
+    font-size: 0.75rem;
+  }
+}
